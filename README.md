@@ -1,2 +1,22 @@
 # latihan01
-hala madrid y nada mas 
+
+HALA MADRID Y NADA MAS 
+
+
+
+
+
+\## David indra Setiawan
+
+
+
+021002305021
+
+
+
+praktikum Analisa big data ekonomika
+
+
+
+
+
